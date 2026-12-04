@@ -21,6 +21,8 @@ Mở [http://localhost:3000](http://localhost:3000). Dùng cửa sổ riêng tư
 
 ## Triển khai
 
+[Deploy to Render](https://render.com/deploy?repo=https://github.com/ngoclp2000/icv) dùng `render.yaml` để tạo một Web Service Node.js tại Singapore, gói Free. Sau khi dịch vụ chạy, mở URL HTTPS do Render cấp. Bản Free có thể ngủ khi không có lưu lượng, làm mất lịch sử chat lưu trong RAM.
+
 Chạy một tiến trình Node có hỗ trợ WebSocket. Dùng `npm ci && npm run build` làm lệnh build và `npm start` làm lệnh khởi động. Cấu hình health check tại `/healthz`. Đặt HTTPS trước ứng dụng và giữ đường dẫn `/socket.io/` chuyển tiếp cả WebSocket upgrade lẫn HTTP polling. Camera và mic cần HTTPS khi truy cập từ thiết bị khác.
 
 | Biến môi trường | Giá trị |
